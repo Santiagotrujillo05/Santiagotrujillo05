@@ -23,7 +23,7 @@ Systems Engineer from Colombia with **3+ years** building web applications with 
 ### 🛠️ Core stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nextjs,react,java,spring,mysql,postgres,git,github&theme=light" alt="Core stack"/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nextjs,react,ts,java,spring,mysql,postgres,git,github&theme=light" alt="Core stack"/>
 </p>
 
 **Also worked with:** Angular · JavaScript · HTML/CSS · Linux · Jira · Scrum
@@ -36,7 +36,7 @@ Systems Engineer from Colombia with **3+ years** building web applications with 
 
 | Project | What it does | Stack | Impact |
 |---|---|---|---|
-| **Fondo Emprender – SENA** | Government platform that funds entrepreneurs: calls, applications, evaluation, follow-up | Laravel · PHP · Next.js · React | National-scale public platform |
+| **Fondo Emprender – SENA** | Government platform that funds entrepreneurs: calls, applications, evaluation, follow-up | Laravel · PHP · Next.js · React · TypeScript · PostgreSQL | National-scale public platform |
 | **Hotel Inventory System – Right On It** | Inventory management and demand-forecasting dashboards for hotel chains | Laravel · PHP · Next.js · React · REST APIs | +25% planning · +40% efficiency |
 | **SGLU – Lab Management Software** | Booking, scheduling and inventory for university labs with role-based access | PHP · MySQL · JavaScript | Official university tool · 100% adoption |
 | **Media Code House** | My web development studio: corporate sites, web systems and AI integrations | Angular · Spring Boot · PHP | 10+ projects · +30% client satisfaction |
