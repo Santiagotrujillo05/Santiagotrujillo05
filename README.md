@@ -13,7 +13,7 @@
 
 Systems Engineer from Colombia with **3+ years** building web applications with **Laravel, Next.js and Java/Spring Boot** for the public, education, hospitality and logistics sectors.
 
-- 🏛️ Built the **Fondo Emprender** platform at **SENA** (Colombia's National Learning Service) with **Laravel + Next.js**, the government fund for entrepreneurs.
+- 🏛️ Built **Fondo Emprender** with **Laravel + Next.js** at **SENA** (Colombia's National Learning Service): the government platform that funds entrepreneurs nationwide.
 - 🏨 Built a **Laravel + Next.js** inventory system for US hotel chains: **+25% resource planning** and **+40% system efficiency**.
 - 🎓 My capstone project became my **university's official lab management tool** with **100% adoption**.
 - 🌎 Spanish (native) · English (upper-intermediate) · Open to remote roles.
